@@ -1,0 +1,7 @@
+version=1.72
+zip=friend-update-v1.72-20261206_1425.zip
+sha256=a2dea4146b61223dd5dea2defcd9c01e92e2c51032748f1ee9e20696500cb900
+size=73346357
+installer=friend-setup.exe
+notes=- 開機自動啟動時，BiasMonitor 視窗和它開的看盤室 Chrome 視窗也縮到工作列（背景小程式，只縮小、不關、不動程式；點工作列叫回來）。 | 下單機本身的規則不變（實單那一台不縮小）。
+edition=friend
