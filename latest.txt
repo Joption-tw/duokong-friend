@@ -1,0 +1,7 @@
+version=1.73
+zip=friend-update-v1.73-20261211_1035.zip
+sha256=2f920496e758a08fdeca6a993ee20300bebfe8f4db07b27f58fc73160d0651cf
+size=73350411
+installer=friend-setup.exe
+notes=- 新策略「MJ 截圖版」（只模擬、不能勾實單）：5 分 K、MACD 6/13/5、KDJ 9,3,3。J 上穿 K/D＋（柱在 0 上或綠柱縮短）做多； | J 下穿＋柱在 0 下＋J > 40 做空。停損 40 點（出場設定可改）、反向訊號出場、收盤前 5 分出，日盤夜盤都做。原本的 MJ 指標不變。 | 十年日盤回測扣成本是賠的，只用來模擬觀察。
+edition=friend
