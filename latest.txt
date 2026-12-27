@@ -1,0 +1,7 @@
+version=1.81
+zip=friend-update-v1.81-20261227_1535.zip
+sha256=4cb98be8c0d36a113e7b9df0f9799d00c2c9c4aeeeb2c82d51362628bf30e22f
+size=60426717
+installer=friend-setup.exe
+notes=- 網頁平倉要用的連結改成從設定檔讀，不再寫在程式裡。用法跟以前一樣，不用另外設定。 | 策略、停損、口數、下單方式都沒有改。
+edition=friend
